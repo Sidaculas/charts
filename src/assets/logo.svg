@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="cool-icon">
+  <defs>
+    <!-- Gradient for a shiny gold effect -->
+    <linearGradient id="gold-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFD700"/>
+      <stop offset="50%" stop-color="#FFC300"/>
+      <stop offset="100%" stop-color="#FFB700"/>
+    </linearGradient>
+
+    <!-- Drop shadow for a glow effect -->
+    <filter id="glow">
+      <feDropShadow dx="0" dy="0" stdDeviation="1.5" flood-color="red" flood-opacity="0.7"/>
+    </filter>
+  </defs>
+
+  <path 
+    d="m3.75 13.5 10.5-11.25L12 10.5h8.25L9.75 21.75 12 13.5H3.75Z" 
+    fill="url(#gold-gradient)" 
+    stroke="red"
+    stroke-width="1.5"
+    stroke-linecap="round" 
+    stroke-linejoin="round"
+    filter="url(#glow)"
+  />
+</svg>
+
